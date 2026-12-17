@@ -20,7 +20,11 @@ ffmpeg streaming bugs are rarely in the ffmpeg command itself. They live in the 
 
 ## Install
 
-Copy the `ffmpeg-stream-pipeline-hardening/` folder into your agent's skills directory:
+```bash
+npx skills add mskillforge/ffmpeg-stream-pipeline-hardening
+```
+
+Or copy the `ffmpeg-stream-pipeline-hardening/` folder into your agent's skills directory:
 
 - Claude Code / OpenCode: `~/.claude/skills/` (project: `.claude/skills/`)
 - Codex CLI and other agents: your agent's skills folder
@@ -34,6 +38,12 @@ Just ask your agent:
 > "The camera stays busy after I close the app"
 > "Latency is 7 seconds, is it the hardware encoder?"
 > "Build me a self-check script that passes without a real camera"
+
+## Buy & Support
+
+Free and open source. If this skill saves you one night of RTSP/encoder debugging, grab the paid edition on Ko-fi — same skill, and it funds ongoing development:
+
+**[Get FFmpeg Streaming Doctor — $12](https://ko-fi.com/s/540df82ec1)** · or all 3 engineering skills in the **[Bundle — $29](https://ko-fi.com/s/b59be60d0c)** (save $4 vs buying separately).
 
 ## License
 
